@@ -1,0 +1,19 @@
+title: "APT29: T1110.003 - Password Spraying (draft)"
+id: 5ba3161d-f1e5-4c50-bcfd-53aedd0b33ae
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1110.003 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1110/003"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1110.003

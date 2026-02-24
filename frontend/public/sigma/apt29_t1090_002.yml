@@ -1,0 +1,19 @@
+title: "APT29: T1090.002 - External Proxy (draft)"
+id: 9341fe6e-4678-489b-8140-fed80b8b1e73
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1090.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1090/002"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1090.002

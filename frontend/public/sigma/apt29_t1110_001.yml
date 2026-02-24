@@ -1,0 +1,19 @@
+title: "APT29: T1110.001 - Password Guessing (draft)"
+id: b206ce5a-0031-4341-ab5b-5a076287a79e
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1110.001 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1110/001"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1110.001

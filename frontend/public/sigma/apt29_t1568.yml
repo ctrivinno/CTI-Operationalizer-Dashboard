@@ -1,0 +1,19 @@
+title: "APT29: T1568 - Dynamic Resolution (draft)"
+id: 36e43642-3485-4140-a17a-e52b8716979c
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1568 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1568"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1568

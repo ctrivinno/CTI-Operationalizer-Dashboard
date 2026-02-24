@@ -1,0 +1,19 @@
+title: "APT29: T1553.005 - Mark-of-the-Web Bypass (draft)"
+id: e76e183a-908f-457a-b323-c8038bd4d10d
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1553.005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1553/005"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1553.005

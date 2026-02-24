@@ -1,0 +1,966 @@
+{
+  "meta": {
+    "actor": "APT29",
+    "created": "2026-02-24",
+    "generator": "cti_operationalizer_v2.py",
+    "version": "2.0",
+    "attack_data": {
+      "enabled": true,
+      "stix_meta": {
+        "source": "https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json",
+        "downloaded_at": "2026-02-24T20:37:55Z",
+        "sha256": "628c4fc3c01b9ef37e1cd84ca3c421e1d43950a43464a14aabd1a7089601dc45"
+      },
+      "actor_lookup": "APT29"
+    }
+  },
+  "items": [
+    {
+      "technique_id": "T1621",
+      "technique_name": "Multi-Factor Authentication Request Generation",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "16373564-ce11-46a8-8174-1d821d9ffbe2",
+      "sigma_rule_path": "sigma\\apt29_t1621.yml"
+    },
+    {
+      "technique_id": "T1003.002",
+      "technique_name": "Security Account Manager",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "15ac8497-158e-4316-a248-fd5f421b555c",
+      "sigma_rule_path": "sigma\\apt29_t1003_002.yml"
+    },
+    {
+      "technique_id": "T1588.002",
+      "technique_name": "Tool",
+      "actor": "APT29",
+      "tactics": [
+        "resource-development"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "a19cb61e-4df2-44e9-9487-015f5485e1e4",
+      "sigma_rule_path": "sigma\\apt29_t1588_002.yml"
+    },
+    {
+      "technique_id": "T1090.004",
+      "technique_name": "Domain Fronting",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "581b2c26-f5a7-4cbb-95e8-f9048fe7af11",
+      "sigma_rule_path": "sigma\\apt29_t1090_004.yml"
+    },
+    {
+      "technique_id": "T1528",
+      "technique_name": "Steal Application Access Token",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "a1d5d109-abee-4735-8368-892547fd2180",
+      "sigma_rule_path": "sigma\\apt29_t1528.yml"
+    },
+    {
+      "technique_id": "T1568",
+      "technique_name": "Dynamic Resolution",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "36e43642-3485-4140-a17a-e52b8716979c",
+      "sigma_rule_path": "sigma\\apt29_t1568.yml"
+    },
+    {
+      "technique_id": "T1068",
+      "technique_name": "Exploitation for Privilege Escalation",
+      "actor": "APT29",
+      "tactics": [
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "5dbf4e9b-573d-4e55-8d09-ec33c3000c15",
+      "sigma_rule_path": "sigma\\apt29_t1068.yml"
+    },
+    {
+      "technique_id": "T1546.003",
+      "technique_name": "Windows Management Instrumentation Event Subscription",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "ac14f13d-9ba1-42eb-b9d1-5a1083f5215f",
+      "sigma_rule_path": "sigma\\apt29_t1546_003.yml"
+    },
+    {
+      "technique_id": "T1547.001",
+      "technique_name": "Registry Run Keys / Startup Folder",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "4e425282-7123-44db-b801-3cd9b5780eea",
+      "sigma_rule_path": "sigma\\apt29_t1547_001.yml"
+    },
+    {
+      "technique_id": "T1136.003",
+      "technique_name": "Cloud Account",
+      "actor": "APT29",
+      "tactics": [
+        "persistence"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "cecf60ee-859a-45c9-b0a8-fe1fdb8b6f65",
+      "sigma_rule_path": "sigma\\apt29_t1136_003.yml"
+    },
+    {
+      "technique_id": "T1098.005",
+      "technique_name": "Device Registration",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "156a0f13-2e64-487c-aa20-8a9c1d417f5b",
+      "sigma_rule_path": "sigma\\apt29_t1098_005.yml"
+    },
+    {
+      "technique_id": "T1587.003",
+      "technique_name": "Digital Certificates",
+      "actor": "APT29",
+      "tactics": [
+        "resource-development"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "23dc7059-304c-4aa7-ae5e-195d4c69bb3f",
+      "sigma_rule_path": "sigma\\apt29_t1587_003.yml"
+    },
+    {
+      "technique_id": "T1005",
+      "technique_name": "Data from Local System",
+      "actor": "APT29",
+      "tactics": [
+        "collection"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "de74ef0f-950c-4bc9-814c-54a5816e4974",
+      "sigma_rule_path": "sigma\\apt29_t1005.yml"
+    },
+    {
+      "technique_id": "T1105",
+      "technique_name": "Ingress Tool Transfer",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "0cb9c728-bb69-4df7-8ebc-12b8ca7b2068",
+      "sigma_rule_path": "sigma\\apt29_t1105.yml"
+    },
+    {
+      "technique_id": "T1651",
+      "technique_name": "Cloud Administration Command",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "0eaad76e-132b-4a3c-96d6-52231d35975b",
+      "sigma_rule_path": "sigma\\apt29_t1651.yml"
+    },
+    {
+      "technique_id": "T1566.001",
+      "technique_name": "Spearphishing Attachment",
+      "actor": "APT29",
+      "tactics": [
+        "initial-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "24a48582-dcf9-438a-a096-0c31bdc54a94",
+      "sigma_rule_path": "sigma\\apt29_t1566_001.yml"
+    },
+    {
+      "technique_id": "T1078.004",
+      "technique_name": "Cloud Accounts",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "862e6cb4-43ab-4116-a4ba-ce119bb72a5a",
+      "sigma_rule_path": "sigma\\apt29_t1078_004.yml"
+    },
+    {
+      "technique_id": "T1053.005",
+      "technique_name": "Scheduled Task",
+      "actor": "APT29",
+      "tactics": [
+        "execution",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "4e0d0688-9df6-495a-a342-b7ed969ca521",
+      "sigma_rule_path": "sigma\\apt29_t1053_005.yml"
+    },
+    {
+      "technique_id": "T1016.001",
+      "technique_name": "Internet Connection Discovery",
+      "actor": "APT29",
+      "tactics": [
+        "discovery"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "511b214a-93c2-46eb-9147-ff2b01cb2049",
+      "sigma_rule_path": "sigma\\apt29_t1016_001.yml"
+    },
+    {
+      "technique_id": "T1587.001",
+      "technique_name": "Malware",
+      "actor": "APT29",
+      "tactics": [
+        "resource-development"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "d5023cec-fbb8-4318-ba41-9afb87a4a8d1",
+      "sigma_rule_path": "sigma\\apt29_t1587_001.yml"
+    },
+    {
+      "technique_id": "T1583.006",
+      "technique_name": "Web Services",
+      "actor": "APT29",
+      "tactics": [
+        "resource-development"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "7bd03ae2-bdda-440d-8041-f2aab852a278",
+      "sigma_rule_path": "sigma\\apt29_t1583_006.yml"
+    },
+    {
+      "technique_id": "T1090.003",
+      "technique_name": "Multi-hop Proxy",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "51b7c8e7-c9e4-4d6c-964b-c3380f542e07",
+      "sigma_rule_path": "sigma\\apt29_t1090_003.yml"
+    },
+    {
+      "technique_id": "T1037",
+      "technique_name": "Boot or Logon Initialization Scripts",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "b97b214e-1208-4503-9d12-393281196011",
+      "sigma_rule_path": "sigma\\apt29_t1037.yml"
+    },
+    {
+      "technique_id": "T1027.006",
+      "technique_name": "HTML Smuggling",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "bc2932b5-85f1-49f6-bb32-d1a2d703a026",
+      "sigma_rule_path": "sigma\\apt29_t1027_006.yml"
+    },
+    {
+      "technique_id": "T1070.004",
+      "technique_name": "File Deletion",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "c9f3c8df-1665-408a-a230-5cc8fbf7b88d",
+      "sigma_rule_path": "sigma\\apt29_t1070_004.yml"
+    },
+    {
+      "technique_id": "T1203",
+      "technique_name": "Exploitation for Client Execution",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "d2246e58-bb48-4526-8aba-47fd8a23d5b1",
+      "sigma_rule_path": "sigma\\apt29_t1203.yml"
+    },
+    {
+      "technique_id": "T1550.003",
+      "technique_name": "Pass the Ticket",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion",
+        "lateral-movement"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "3a580b5a-3849-43ac-8b6d-f705e8ef4f51",
+      "sigma_rule_path": "sigma\\apt29_t1550_003.yml"
+    },
+    {
+      "technique_id": "T1204.001",
+      "technique_name": "Malicious Link",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "d0805d8c-9064-48a3-806b-4aa1fbcf1f6c",
+      "sigma_rule_path": "sigma\\apt29_t1204_001.yml"
+    },
+    {
+      "technique_id": "T1036.005",
+      "technique_name": "Match Legitimate Resource Name or Location",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "7b526d66-acb1-462b-bc57-87310f573891",
+      "sigma_rule_path": "sigma\\apt29_t1036_005.yml"
+    },
+    {
+      "technique_id": "T1110.003",
+      "technique_name": "Password Spraying",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "5ba3161d-f1e5-4c50-bcfd-53aedd0b33ae",
+      "sigma_rule_path": "sigma\\apt29_t1110_003.yml"
+    },
+    {
+      "technique_id": "T1114.002",
+      "technique_name": "Remote Email Collection",
+      "actor": "APT29",
+      "tactics": [
+        "collection"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "d3174d83-dfe3-4c3f-ad48-f62ab7cefecb",
+      "sigma_rule_path": "sigma\\apt29_t1114_002.yml"
+    },
+    {
+      "technique_id": "T1027.001",
+      "technique_name": "Binary Padding",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "afc8ef9a-5203-416b-8eae-6ca42f31f28a",
+      "sigma_rule_path": "sigma\\apt29_t1027_001.yml"
+    },
+    {
+      "technique_id": "T1556.007",
+      "technique_name": "Hybrid Identity",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access",
+        "defense-evasion",
+        "persistence"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "a41c3af3-07de-4baf-b8ec-8388ddb2bb15",
+      "sigma_rule_path": "sigma\\apt29_t1556_007.yml"
+    },
+    {
+      "technique_id": "T1059.001",
+      "technique_name": "PowerShell",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "8ecab87f-2d2c-44ae-a6b5-66b9950af5d8",
+      "sigma_rule_path": "sigma\\apt29_t1059_001.yml"
+    },
+    {
+      "technique_id": "T1133",
+      "technique_name": "External Remote Services",
+      "actor": "APT29",
+      "tactics": [
+        "initial-access",
+        "persistence"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "6dccf158-e17d-45a2-af2d-6fb45ed1b80a",
+      "sigma_rule_path": "sigma\\apt29_t1133.yml"
+    },
+    {
+      "technique_id": "T1037.004",
+      "technique_name": "RC Scripts",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "3c9714b9-7c27-49b8-8f26-ba156c8c186a",
+      "sigma_rule_path": "sigma\\apt29_t1037_004.yml"
+    },
+    {
+      "technique_id": "T1021.007",
+      "technique_name": "Cloud Services",
+      "actor": "APT29",
+      "tactics": [
+        "lateral-movement"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "154abf19-1183-45d6-8489-f6932b2809d4",
+      "sigma_rule_path": "sigma\\apt29_t1021_007.yml"
+    },
+    {
+      "technique_id": "T1595.002",
+      "technique_name": "Vulnerability Scanning",
+      "actor": "APT29",
+      "tactics": [
+        "reconnaissance"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "978257b0-8a24-4e74-9f6d-204907b4cb2f",
+      "sigma_rule_path": "sigma\\apt29_t1595_002.yml"
+    },
+    {
+      "technique_id": "T1566.002",
+      "technique_name": "Spearphishing Link",
+      "actor": "APT29",
+      "tactics": [
+        "initial-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "c960f8e5-a645-45e5-9479-e8171e8d4a2f",
+      "sigma_rule_path": "sigma\\apt29_t1566_002.yml"
+    },
+    {
+      "technique_id": "T1070.006",
+      "technique_name": "Timestomp",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "bbb7acd0-dacd-42f0-8edc-080d0b56b585",
+      "sigma_rule_path": "sigma\\apt29_t1070_006.yml"
+    },
+    {
+      "technique_id": "T1586.003",
+      "technique_name": "Cloud Accounts",
+      "actor": "APT29",
+      "tactics": [
+        "resource-development"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "b385c510-65d5-4665-96f0-e379aa335c64",
+      "sigma_rule_path": "sigma\\apt29_t1586_003.yml"
+    },
+    {
+      "technique_id": "T1090.002",
+      "technique_name": "External Proxy",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "9341fe6e-4678-489b-8140-fed80b8b1e73",
+      "sigma_rule_path": "sigma\\apt29_t1090_002.yml"
+    },
+    {
+      "technique_id": "T1573",
+      "technique_name": "Encrypted Channel",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "b3544798-f282-4947-8ed5-561f3c82a254",
+      "sigma_rule_path": "sigma\\apt29_t1573.yml"
+    },
+    {
+      "technique_id": "T1047",
+      "technique_name": "Windows Management Instrumentation",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "41005282-5a6a-44ac-831b-5aa43d9744fd",
+      "sigma_rule_path": "sigma\\apt29_t1047.yml"
+    },
+    {
+      "technique_id": "T1110.001",
+      "technique_name": "Password Guessing",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "b206ce5a-0031-4341-ab5b-5a076287a79e",
+      "sigma_rule_path": "sigma\\apt29_t1110_001.yml"
+    },
+    {
+      "technique_id": "T1199",
+      "technique_name": "Trusted Relationship",
+      "actor": "APT29",
+      "tactics": [
+        "initial-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "e1006467-4223-4458-b7d5-11edc2fc7610",
+      "sigma_rule_path": "sigma\\apt29_t1199.yml"
+    },
+    {
+      "technique_id": "T1566.003",
+      "technique_name": "Spearphishing via Service",
+      "actor": "APT29",
+      "tactics": [
+        "initial-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "9f6cd8b8-652b-44e9-a018-75f589565930",
+      "sigma_rule_path": "sigma\\apt29_t1566_003.yml"
+    },
+    {
+      "technique_id": "T1078",
+      "technique_name": "Valid Accounts",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Autenticaciones desde ubicaciones/ASNs no habituales.",
+        "Accesos laterales: misma cuenta autenticando en múltiples hosts en ventana corta."
+      ],
+      "sigma_rule_id": "cf46100e-73c7-400d-a885-aad1dcaedfc0",
+      "sigma_rule_path": "sigma\\apt29_t1078.yml"
+    },
+    {
+      "technique_id": "T1505.003",
+      "technique_name": "Web Shell",
+      "actor": "APT29",
+      "tactics": [
+        "persistence"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "e61f23c1-cd35-43b3-bd1a-413017bd95d9",
+      "sigma_rule_path": "sigma\\apt29_t1505_003.yml"
+    },
+    {
+      "technique_id": "T1059.006",
+      "technique_name": "Python",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "8bd48b93-257e-4ad4-abe1-338dd7958858",
+      "sigma_rule_path": "sigma\\apt29_t1059_006.yml"
+    },
+    {
+      "technique_id": "T1665",
+      "technique_name": "Hide Infrastructure",
+      "actor": "APT29",
+      "tactics": [
+        "command-and-control"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "3dad16f5-c776-4612-8066-ba9104e52eb2",
+      "sigma_rule_path": "sigma\\apt29_t1665.yml"
+    },
+    {
+      "technique_id": "T1218.005",
+      "technique_name": "Mshta",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "8db08008-f713-470d-947d-03e9b0e7c34e",
+      "sigma_rule_path": "sigma\\apt29_t1218_005.yml"
+    },
+    {
+      "technique_id": "T1003.004",
+      "technique_name": "LSA Secrets",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "23b91a94-e345-40df-a39d-b6d6836397e2",
+      "sigma_rule_path": "sigma\\apt29_t1003_004.yml"
+    },
+    {
+      "technique_id": "T1190",
+      "technique_name": "Exploit Public-Facing Application",
+      "actor": "APT29",
+      "tactics": [
+        "initial-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "fc2f7dae-bb22-41c9-a49e-144b081bbcb5",
+      "sigma_rule_path": "sigma\\apt29_t1190.yml"
+    },
+    {
+      "technique_id": "T1553.005",
+      "technique_name": "Mark-of-the-Web Bypass",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "e76e183a-908f-457a-b323-c8038bd4d10d",
+      "sigma_rule_path": "sigma\\apt29_t1553_005.yml"
+    },
+    {
+      "technique_id": "T1649",
+      "technique_name": "Steal or Forge Authentication Certificates",
+      "actor": "APT29",
+      "tactics": [
+        "credential-access"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "a019ff12-041e-486d-a772-7cbe7b70bc18",
+      "sigma_rule_path": "sigma\\apt29_t1649.yml"
+    },
+    {
+      "technique_id": "T1087.004",
+      "technique_name": "Cloud Account",
+      "actor": "APT29",
+      "tactics": [
+        "discovery"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "81820403-2075-417a-984c-40f97a1cf075",
+      "sigma_rule_path": "sigma\\apt29_t1087_004.yml"
+    },
+    {
+      "technique_id": "T1098.002",
+      "technique_name": "Additional Email Delegate Permissions",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "fecba396-a88c-4dc1-8e87-0ca2c778064b",
+      "sigma_rule_path": "sigma\\apt29_t1098_002.yml"
+    },
+    {
+      "technique_id": "T1078.003",
+      "technique_name": "Local Accounts",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion",
+        "initial-access",
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "108ed1f0-4ac0-4ff2-a4d4-f0483d2a0331",
+      "sigma_rule_path": "sigma\\apt29_t1078_003.yml"
+    },
+    {
+      "technique_id": "T1546.008",
+      "technique_name": "Accessibility Features",
+      "actor": "APT29",
+      "tactics": [
+        "persistence",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "7166294c-047b-4295-82cd-a7c8c636f79d",
+      "sigma_rule_path": "sigma\\apt29_t1546_008.yml"
+    },
+    {
+      "technique_id": "T1059.009",
+      "technique_name": "Cloud API",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "c21f8d2e-d2d1-45c4-9724-6a6a1b3c41c3",
+      "sigma_rule_path": "sigma\\apt29_t1059_009.yml"
+    },
+    {
+      "technique_id": "T1586.002",
+      "technique_name": "Email Accounts",
+      "actor": "APT29",
+      "tactics": [
+        "resource-development"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "50d182f1-01f8-4a31-9aec-f7b310c277fc",
+      "sigma_rule_path": "sigma\\apt29_t1586_002.yml"
+    },
+    {
+      "technique_id": "T1562.008",
+      "technique_name": "Disable or Modify Cloud Logs",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "ddadadd0-f6ed-4b7c-96b2-f13668020cf2",
+      "sigma_rule_path": "sigma\\apt29_t1562_008.yml"
+    },
+    {
+      "technique_id": "T1204.002",
+      "technique_name": "Malicious File",
+      "actor": "APT29",
+      "tactics": [
+        "execution"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "f33a681e-2195-4e46-8a2b-3aa1175949ee",
+      "sigma_rule_path": "sigma\\apt29_t1204_002.yml"
+    },
+    {
+      "technique_id": "T1548.002",
+      "technique_name": "Bypass User Account Control",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion",
+        "privilege-escalation"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "2a0f7a2a-9480-4839-b760-f7b1a3cf7e7e",
+      "sigma_rule_path": "sigma\\apt29_t1548_002.yml"
+    },
+    {
+      "technique_id": "T1027.002",
+      "technique_name": "Software Packing",
+      "actor": "APT29",
+      "tactics": [
+        "defense-evasion"
+      ],
+      "hunting_hypotheses": [
+        "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
+        "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
+      ],
+      "sigma_rule_id": "8794465b-270b-4d1b-af4c-cd813d9a04dd",
+      "sigma_rule_path": "sigma\\apt29_t1027_002.yml"
+    }
+  ]
+}

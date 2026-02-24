@@ -1,0 +1,19 @@
+title: "APT29: T1005 - Data from Local System (draft)"
+id: de74ef0f-950c-4bc9-814c-54a5816e4974
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1005"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1005

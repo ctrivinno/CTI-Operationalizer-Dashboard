@@ -1,0 +1,19 @@
+title: "APT29: T1090.004 - Domain Fronting (draft)"
+id: 581b2c26-f5a7-4cbb-95e8-f9048fe7af11
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1090.004 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1090/004"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1090.004

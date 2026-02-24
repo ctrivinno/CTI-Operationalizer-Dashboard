@@ -1,0 +1,19 @@
+title: "APT29: T1566.002 - Spearphishing Link (draft)"
+id: c960f8e5-a645-45e5-9479-e8171e8d4a2f
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1566.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1566/002"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1566.002

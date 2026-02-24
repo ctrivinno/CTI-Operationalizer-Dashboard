@@ -1,0 +1,25 @@
+title: "APT29: T1078 - Valid Accounts (draft)"
+id: cf46100e-73c7-400d-a885-aad1dcaedfc0
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1078 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1078"
+logsource:
+  product: windows
+  service: security
+detection:
+  selection:
+    EventID:
+      - 4624
+    LogonType:
+      - 3
+      - 10
+  condition: selection
+falsepositives:
+  - VPN/RDP corporativo
+  - Cuentas de servicio
+level: medium
+tags:
+  - attack.t1078

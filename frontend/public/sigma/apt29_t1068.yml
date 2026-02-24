@@ -1,0 +1,19 @@
+title: "APT29: T1068 - Exploitation for Privilege Escalation (draft)"
+id: 5dbf4e9b-573d-4e55-8d09-ec33c3000c15
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1068 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1068"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1068

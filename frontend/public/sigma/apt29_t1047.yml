@@ -1,0 +1,19 @@
+title: "APT29: T1047 - Windows Management Instrumentation (draft)"
+id: 41005282-5a6a-44ac-831b-5aa43d9744fd
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1047 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1047"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1047

@@ -1,0 +1,19 @@
+title: "APT29: T1586.002 - Email Accounts (draft)"
+id: 50d182f1-01f8-4a31-9aec-f7b310c277fc
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1586.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1586/002"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1586.002

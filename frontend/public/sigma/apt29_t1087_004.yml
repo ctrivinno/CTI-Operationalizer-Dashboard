@@ -1,0 +1,19 @@
+title: "APT29: T1087.004 - Cloud Account (draft)"
+id: 81820403-2075-417a-984c-40f97a1cf075
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1087.004 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1087/004"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1087.004

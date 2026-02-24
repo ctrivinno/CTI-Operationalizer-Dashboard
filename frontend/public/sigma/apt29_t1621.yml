@@ -1,0 +1,19 @@
+title: "APT29: T1621 - Multi-Factor Authentication Request Generation (draft)"
+id: 16373564-ce11-46a8-8174-1d821d9ffbe2
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1621 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1621"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1621

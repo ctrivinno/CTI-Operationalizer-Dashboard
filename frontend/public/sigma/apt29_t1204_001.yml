@@ -1,0 +1,19 @@
+title: "APT29: T1204.001 - Malicious Link (draft)"
+id: d0805d8c-9064-48a3-806b-4aa1fbcf1f6c
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1204.001 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1204/001"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1204.001

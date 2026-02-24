@@ -1,0 +1,19 @@
+title: "APT29: T1218.005 - Mshta (draft)"
+id: 8db08008-f713-470d-947d-03e9b0e7c34e
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1218.005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1218/005"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1218.005

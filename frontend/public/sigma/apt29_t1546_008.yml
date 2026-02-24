@@ -1,0 +1,19 @@
+title: "APT29: T1546.008 - Accessibility Features (draft)"
+id: 7166294c-047b-4295-82cd-a7c8c636f79d
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1546.008 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1546/008"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1546.008

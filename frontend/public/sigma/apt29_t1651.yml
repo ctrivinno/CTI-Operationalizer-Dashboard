@@ -1,0 +1,19 @@
+title: "APT29: T1651 - Cloud Administration Command (draft)"
+id: 0eaad76e-132b-4a3c-96d6-52231d35975b
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1651 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1651"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1651

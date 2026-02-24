@@ -1,0 +1,19 @@
+title: "APT29: T1037 - Boot or Logon Initialization Scripts (draft)"
+id: b97b214e-1208-4503-9d12-393281196011
+status: experimental
+description: Borrador SIGMA generado a partir de técnica MITRE T1037 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
+author: Cristina Triviño Troya
+date: 2026-02-24
+references:
+  - "https://attack.mitre.org/techniques/T1037"
+logsource:
+  product: windows
+detection:
+  selection:
+
+  condition: selection
+falsepositives:
+  - Actividad legítima no clasificada
+level: low
+tags:
+  - attack.t1037
