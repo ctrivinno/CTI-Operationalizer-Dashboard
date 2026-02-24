@@ -1,5 +1,5 @@
 title: "APT29: T1203 - Exploitation for Client Execution (draft)"
-id: d2246e58-bb48-4526-8aba-47fd8a23d5b1
+id: 3a503792-ebbb-4528-ab1a-2050c82e02de
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1203 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

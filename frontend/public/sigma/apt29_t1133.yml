@@ -1,5 +1,5 @@
 title: "APT29: T1133 - External Remote Services (draft)"
-id: 6dccf158-e17d-45a2-af2d-6fb45ed1b80a
+id: c25a3c6e-27ea-476f-87c1-f96ad6184e49
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1133 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -1,7 +1,17 @@
+import { useState } from 'react'
+
 export default function TechniqueModal({ open, onClose, technique }) {
   if (!open || !technique) return null
-  const copyPath = () => {
-    if (technique.sigma_rule_path) navigator.clipboard.writeText(technique.sigma_rule_path)
+  const [copied, setCopied] = useState(false)
+  const copyPath = async () => {
+    const raw = technique.sigma_rule_path
+    if (!raw) return
+    const norm = String(raw).replace(/\\\\/g, '/').replace(/\\/g, '/')
+    try {
+      await navigator.clipboard.writeText(norm)
+      setCopied(true)
+      setTimeout(() => setCopied(false), 1500)
+    } catch {}
   }
   return (
     <div className="modal-backdrop" onClick={onClose}>
@@ -27,8 +37,13 @@ export default function TechniqueModal({ open, onClose, technique }) {
         <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
           {technique.sigma_rule_path ? (
             <>
-              <a className="btn" href={`/${technique.sigma_rule_path}`} target="_blank" rel="noreferrer">Abrir regla SIGMA</a>
-              <button className="btn" onClick={copyPath}>Copiar ruta</button>
+              <button className="btn" onClick={copyPath} disabled={copied}>
+                {copied ? 'Copiado ✓' : 'Copiar ruta SIGMA'}
+              </button>
+              <span className="badge">
+                {String(technique.sigma_rule_path).replace(/\\\\/g, '/').replace(/\\/g, '/')}
+              </span>
+              {copied && <span className="badge" style={{ background: '#1e2a3f', color: '#9fd6a5' }}>Copiado al portapapeles</span>}
             </>
           ) : (
             <div className="notice">Sin ruta SIGMA disponible</div>

@@ -1,5 +1,5 @@
 title: "APT29: T1587.003 - Digital Certificates (draft)"
-id: 23dc7059-304c-4aa7-ae5e-195d4c69bb3f
+id: 37de21ce-b78f-4df9-9ade-4cb1de7c893f
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1587.003 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

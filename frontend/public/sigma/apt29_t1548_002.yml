@@ -1,5 +1,5 @@
 title: "APT29: T1548.002 - Bypass User Account Control (draft)"
-id: 2a0f7a2a-9480-4839-b760-f7b1a3cf7e7e
+id: 047a1ce8-4a26-4cfd-9e78-08e2ed4f72fa
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1548.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

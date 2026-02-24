@@ -1,5 +1,5 @@
 title: "APT29: T1047 - Windows Management Instrumentation (draft)"
-id: 41005282-5a6a-44ac-831b-5aa43d9744fd
+id: 93c0234c-274b-416c-a997-613ad36f2ea0
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1047 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

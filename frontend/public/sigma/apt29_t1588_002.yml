@@ -1,5 +1,5 @@
 title: "APT29: T1588.002 - Tool (draft)"
-id: a19cb61e-4df2-44e9-9487-015f5485e1e4
+id: 24a3e663-cea7-4b95-907b-4f73fc5ae4ec
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1588.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -1,5 +1,5 @@
 title: "APT29: T1078.004 - Cloud Accounts (draft)"
-id: 862e6cb4-43ab-4116-a4ba-ce119bb72a5a
+id: 8e615572-478d-4bff-b91b-ac45970a1ddb
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1078.004 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

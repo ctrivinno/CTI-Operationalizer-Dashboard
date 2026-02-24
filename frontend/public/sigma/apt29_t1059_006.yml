@@ -1,5 +1,5 @@
 title: "APT29: T1059.006 - Python (draft)"
-id: 8bd48b93-257e-4ad4-abe1-338dd7958858
+id: 5e99a790-3ff3-4451-9f98-e52ab748ede5
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1059.006 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

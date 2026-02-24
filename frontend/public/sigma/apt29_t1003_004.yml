@@ -1,5 +1,5 @@
 title: "APT29: T1003.004 - LSA Secrets (draft)"
-id: 23b91a94-e345-40df-a39d-b6d6836397e2
+id: 69aefbed-4836-4094-959b-d618e9af5961
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1003.004 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

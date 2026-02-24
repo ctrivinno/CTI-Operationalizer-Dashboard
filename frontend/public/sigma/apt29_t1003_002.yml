@@ -1,5 +1,5 @@
 title: "APT29: T1003.002 - Security Account Manager (draft)"
-id: 15ac8497-158e-4316-a248-fd5f421b555c
+id: e4c1e405-aea4-4a95-af11-8eb6dfcb2d65
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1003.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

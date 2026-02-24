@@ -1,5 +1,5 @@
 title: "APT29: T1556.007 - Hybrid Identity (draft)"
-id: a41c3af3-07de-4baf-b8ec-8388ddb2bb15
+id: d0c00126-e9d8-4c1a-b16c-b12f37a84474
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1556.007 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

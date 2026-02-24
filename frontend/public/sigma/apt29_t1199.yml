@@ -1,5 +1,5 @@
 title: "APT29: T1199 - Trusted Relationship (draft)"
-id: e1006467-4223-4458-b7d5-11edc2fc7610
+id: c991149b-96ee-4b5e-bd91-f480e8a0ef83
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1199 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

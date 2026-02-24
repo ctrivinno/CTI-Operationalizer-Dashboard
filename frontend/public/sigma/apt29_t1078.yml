@@ -1,5 +1,5 @@
 title: "APT29: T1078 - Valid Accounts (draft)"
-id: cf46100e-73c7-400d-a885-aad1dcaedfc0
+id: 6c7602ed-9ba5-42af-928e-45de72af1ce3
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1078 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

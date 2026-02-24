@@ -1,5 +1,5 @@
 title: "APT29: T1070.004 - File Deletion (draft)"
-id: c9f3c8df-1665-408a-a230-5cc8fbf7b88d
+id: 340fcd36-5f61-44d4-9d8c-09bdcc4674d7
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1070.004 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

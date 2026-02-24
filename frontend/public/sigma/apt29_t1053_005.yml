@@ -1,5 +1,5 @@
 title: "APT29: T1053.005 - Scheduled Task (draft)"
-id: 4e0d0688-9df6-495a-a342-b7ed969ca521
+id: be032c14-e79e-48c6-be83-550f629a1286
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1053.005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

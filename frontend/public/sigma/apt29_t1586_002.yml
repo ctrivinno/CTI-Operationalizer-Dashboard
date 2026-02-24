@@ -1,5 +1,5 @@
 title: "APT29: T1586.002 - Email Accounts (draft)"
-id: 50d182f1-01f8-4a31-9aec-f7b310c277fc
+id: a34de1c2-ba2f-472b-80f7-3211c216f456
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1586.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

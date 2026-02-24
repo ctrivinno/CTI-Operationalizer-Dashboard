@@ -1,5 +1,5 @@
 title: "APT29: T1204.002 - Malicious File (draft)"
-id: f33a681e-2195-4e46-8a2b-3aa1175949ee
+id: c91b3f6c-f709-41d9-b2e3-e5bf7df1b5a8
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1204.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

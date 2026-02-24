@@ -1,5 +1,5 @@
 title: "APT29: T1078.003 - Local Accounts (draft)"
-id: 108ed1f0-4ac0-4ff2-a4d4-f0483d2a0331
+id: 2eeb3059-ca64-4d8e-80e1-e733088261c8
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1078.003 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

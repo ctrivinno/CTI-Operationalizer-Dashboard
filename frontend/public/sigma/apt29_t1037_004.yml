@@ -1,5 +1,5 @@
 title: "APT29: T1037.004 - RC Scripts (draft)"
-id: 3c9714b9-7c27-49b8-8f26-ba156c8c186a
+id: 9af35cff-58c3-4302-b886-66ed1e90a1d5
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1037.004 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

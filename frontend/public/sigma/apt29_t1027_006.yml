@@ -1,5 +1,5 @@
 title: "APT29: T1027.006 - HTML Smuggling (draft)"
-id: bc2932b5-85f1-49f6-bb32-d1a2d703a026
+id: 3d3f4ae9-99c7-4d71-b273-a9bf55127f4d
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1027.006 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

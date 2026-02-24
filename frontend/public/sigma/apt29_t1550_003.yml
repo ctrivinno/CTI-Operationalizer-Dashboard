@@ -1,5 +1,5 @@
 title: "APT29: T1550.003 - Pass the Ticket (draft)"
-id: 3a580b5a-3849-43ac-8b6d-f705e8ef4f51
+id: b27e0fa8-ab63-4189-b558-e891f0e29e1a
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1550.003 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

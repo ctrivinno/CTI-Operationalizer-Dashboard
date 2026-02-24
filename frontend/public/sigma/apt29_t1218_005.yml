@@ -1,5 +1,5 @@
 title: "APT29: T1218.005 - Mshta (draft)"
-id: 8db08008-f713-470d-947d-03e9b0e7c34e
+id: 244b76bf-6164-4027-af26-3d216dc5742a
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1218.005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

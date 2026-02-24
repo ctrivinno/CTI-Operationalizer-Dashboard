@@ -1,5 +1,5 @@
 title: "APT29: T1573 - Encrypted Channel (draft)"
-id: b3544798-f282-4947-8ed5-561f3c82a254
+id: 86ee3378-36eb-4de8-aabc-5c0d53bbfc0c
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1573 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

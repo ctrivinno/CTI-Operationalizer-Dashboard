@@ -1,5 +1,5 @@
 title: "APT29: T1562.008 - Disable or Modify Cloud Logs (draft)"
-id: ddadadd0-f6ed-4b7c-96b2-f13668020cf2
+id: e27bb3df-94f7-4ade-9275-cde48c294a0e
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1562.008 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

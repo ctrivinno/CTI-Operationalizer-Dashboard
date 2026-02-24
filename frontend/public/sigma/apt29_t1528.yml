@@ -1,5 +1,5 @@
 title: "APT29: T1528 - Steal Application Access Token (draft)"
-id: a1d5d109-abee-4735-8368-892547fd2180
+id: 3cb3e709-8bdc-457b-83a4-4d8941c03059
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1528 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

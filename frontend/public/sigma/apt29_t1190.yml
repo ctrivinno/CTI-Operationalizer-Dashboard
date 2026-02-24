@@ -1,5 +1,5 @@
 title: "APT29: T1190 - Exploit Public-Facing Application (draft)"
-id: fc2f7dae-bb22-41c9-a49e-144b081bbcb5
+id: 94ff57f7-dec6-4972-9f02-ad0d01bad0c2
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1190 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

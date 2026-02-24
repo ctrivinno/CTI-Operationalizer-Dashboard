@@ -1,5 +1,5 @@
 title: "APT29: T1547.001 - Registry Run Keys / Startup Folder (draft)"
-id: 4e425282-7123-44db-b801-3cd9b5780eea
+id: 4cdbbc26-df81-4149-80e8-b5745dbf6d26
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1547.001 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

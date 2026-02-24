@@ -1,5 +1,5 @@
 title: "APT29: T1059.009 - Cloud API (draft)"
-id: c21f8d2e-d2d1-45c4-9724-6a6a1b3c41c3
+id: c95a3505-f827-4401-bfdd-6c1551f10d71
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1059.009 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -1,5 +1,5 @@
 title: "APT29: T1566.002 - Spearphishing Link (draft)"
-id: c960f8e5-a645-45e5-9479-e8171e8d4a2f
+id: d05596cf-37b3-43f8-8286-bb82b8078128
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1566.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -1,5 +1,5 @@
 title: "APT29: T1586.003 - Cloud Accounts (draft)"
-id: b385c510-65d5-4665-96f0-e379aa335c64
+id: 2dffcbba-a58a-4c9e-a998-d48fabebeedc
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1586.003 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

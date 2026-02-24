@@ -1,5 +1,5 @@
 title: "APT29: T1665 - Hide Infrastructure (draft)"
-id: 3dad16f5-c776-4612-8066-ba9104e52eb2
+id: 4ccdac02-298b-4442-976a-563342634f75
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1665 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

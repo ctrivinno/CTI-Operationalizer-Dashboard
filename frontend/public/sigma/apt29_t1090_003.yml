@@ -1,5 +1,5 @@
 title: "APT29: T1090.003 - Multi-hop Proxy (draft)"
-id: 51b7c8e7-c9e4-4d6c-964b-c3380f542e07
+id: f989b4af-bc7d-4026-bb13-d77dcd6276a7
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1090.003 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

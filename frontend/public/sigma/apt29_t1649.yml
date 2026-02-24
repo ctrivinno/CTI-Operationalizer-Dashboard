@@ -1,5 +1,5 @@
 title: "APT29: T1649 - Steal or Forge Authentication Certificates (draft)"
-id: a019ff12-041e-486d-a772-7cbe7b70bc18
+id: 07b72565-b950-4064-be4a-e46719266c80
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1649 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

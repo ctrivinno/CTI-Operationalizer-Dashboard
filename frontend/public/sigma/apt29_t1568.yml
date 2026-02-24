@@ -1,5 +1,5 @@
 title: "APT29: T1568 - Dynamic Resolution (draft)"
-id: 36e43642-3485-4140-a17a-e52b8716979c
+id: 5b629aa4-d6ec-4074-b54c-abec39ebadeb
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1568 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -104,7 +104,10 @@ export default function TechniqueTable({ items, onViewHypotheses }) {
               </td>
               <td>
                 {row.sigma_rule_path ? (
-                  <a href={`/${row.sigma_rule_path}`} target="_blank" rel="noreferrer">Link</a>
+                  (() => {
+                    const norm = String(row.sigma_rule_path).replace(/\\\\/g, '/').replace(/\\/g, '/')
+                    return <a href={`/${norm}`} target="_blank" rel="noreferrer">Link</a>
+                  })()
                 ) : (
                   <span style={{ color: 'var(--color-text-muted)' }}>—</span>
                 )}

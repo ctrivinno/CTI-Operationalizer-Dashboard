@@ -1,5 +1,5 @@
 title: "APT29: T1059.001 - PowerShell (draft)"
-id: 8ecab87f-2d2c-44ae-a6b5-66b9950af5d8
+id: 06602378-db3c-46a4-a212-a5f09cad948c
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1059.001 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

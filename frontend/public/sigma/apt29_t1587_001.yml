@@ -1,5 +1,5 @@
 title: "APT29: T1587.001 - Malware (draft)"
-id: d5023cec-fbb8-4318-ba41-9afb87a4a8d1
+id: f16a2575-f59e-4b51-809b-5b4461964e5e
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1587.001 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

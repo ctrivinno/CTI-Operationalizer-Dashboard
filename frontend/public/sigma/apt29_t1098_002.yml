@@ -1,5 +1,5 @@
 title: "APT29: T1098.002 - Additional Email Delegate Permissions (draft)"
-id: fecba396-a88c-4dc1-8e87-0ca2c778064b
+id: 6934eacc-f376-4df4-95b8-23dee02c667b
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1098.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

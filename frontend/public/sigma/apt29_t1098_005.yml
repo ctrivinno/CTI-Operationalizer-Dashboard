@@ -1,5 +1,5 @@
 title: "APT29: T1098.005 - Device Registration (draft)"
-id: 156a0f13-2e64-487c-aa20-8a9c1d417f5b
+id: d9d5f63a-d3bc-402f-ae53-944db996d32c
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1098.005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -1,5 +1,5 @@
 title: "APT29: T1036.005 - Match Legitimate Resource Name or Location (draft)"
-id: 7b526d66-acb1-462b-bc57-87310f573891
+id: 83cb7107-d73a-465e-9687-d52883a922b7
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1036.005 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

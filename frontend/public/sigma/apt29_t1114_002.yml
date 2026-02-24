@@ -1,5 +1,5 @@
 title: "APT29: T1114.002 - Remote Email Collection (draft)"
-id: d3174d83-dfe3-4c3f-ad48-f62ab7cefecb
+id: 884b6469-0351-4917-a735-a1c9ade3c4fd
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1114.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

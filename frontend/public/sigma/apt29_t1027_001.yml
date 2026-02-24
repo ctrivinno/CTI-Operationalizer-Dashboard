@@ -1,5 +1,5 @@
 title: "APT29: T1027.001 - Binary Padding (draft)"
-id: afc8ef9a-5203-416b-8eae-6ca42f31f28a
+id: 9aceef21-9a17-4787-8acc-b03782e238e5
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1027.001 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

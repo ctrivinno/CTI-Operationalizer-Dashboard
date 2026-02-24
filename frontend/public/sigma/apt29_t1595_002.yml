@@ -1,5 +1,5 @@
 title: "APT29: T1595.002 - Vulnerability Scanning (draft)"
-id: 978257b0-8a24-4e74-9f6d-204907b4cb2f
+id: d93221de-a006-4479-9abb-cce3bde7296a
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1595.002 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

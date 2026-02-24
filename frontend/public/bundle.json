@@ -8,7 +8,7 @@
       "enabled": true,
       "stix_meta": {
         "source": "https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json",
-        "downloaded_at": "2026-02-24T20:37:55Z",
+        "downloaded_at": "2026-02-24T21:53:54Z",
         "sha256": "628c4fc3c01b9ef37e1cd84ca3c421e1d43950a43464a14aabd1a7089601dc45"
       },
       "actor_lookup": "APT29"
@@ -26,7 +26,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "16373564-ce11-46a8-8174-1d821d9ffbe2",
+      "sigma_rule_id": "dfb56a25-d0c4-40d4-ad75-11c07a86742a",
       "sigma_rule_path": "sigma\\apt29_t1621.yml"
     },
     {
@@ -40,7 +40,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "15ac8497-158e-4316-a248-fd5f421b555c",
+      "sigma_rule_id": "e4c1e405-aea4-4a95-af11-8eb6dfcb2d65",
       "sigma_rule_path": "sigma\\apt29_t1003_002.yml"
     },
     {
@@ -54,7 +54,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "a19cb61e-4df2-44e9-9487-015f5485e1e4",
+      "sigma_rule_id": "24a3e663-cea7-4b95-907b-4f73fc5ae4ec",
       "sigma_rule_path": "sigma\\apt29_t1588_002.yml"
     },
     {
@@ -68,7 +68,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "581b2c26-f5a7-4cbb-95e8-f9048fe7af11",
+      "sigma_rule_id": "2cf90a85-87ad-40aa-9ba6-44e4c9e09aad",
       "sigma_rule_path": "sigma\\apt29_t1090_004.yml"
     },
     {
@@ -82,7 +82,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "a1d5d109-abee-4735-8368-892547fd2180",
+      "sigma_rule_id": "3cb3e709-8bdc-457b-83a4-4d8941c03059",
       "sigma_rule_path": "sigma\\apt29_t1528.yml"
     },
     {
@@ -96,7 +96,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "36e43642-3485-4140-a17a-e52b8716979c",
+      "sigma_rule_id": "5b629aa4-d6ec-4074-b54c-abec39ebadeb",
       "sigma_rule_path": "sigma\\apt29_t1568.yml"
     },
     {
@@ -110,7 +110,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "5dbf4e9b-573d-4e55-8d09-ec33c3000c15",
+      "sigma_rule_id": "153619ab-e103-42e5-b578-453c365d73ce",
       "sigma_rule_path": "sigma\\apt29_t1068.yml"
     },
     {
@@ -125,7 +125,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "ac14f13d-9ba1-42eb-b9d1-5a1083f5215f",
+      "sigma_rule_id": "f84ec2ca-14ff-47b9-b2bd-c47ee2a33c1d",
       "sigma_rule_path": "sigma\\apt29_t1546_003.yml"
     },
     {
@@ -140,7 +140,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "4e425282-7123-44db-b801-3cd9b5780eea",
+      "sigma_rule_id": "4cdbbc26-df81-4149-80e8-b5745dbf6d26",
       "sigma_rule_path": "sigma\\apt29_t1547_001.yml"
     },
     {
@@ -154,7 +154,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "cecf60ee-859a-45c9-b0a8-fe1fdb8b6f65",
+      "sigma_rule_id": "a1acacd9-a634-42e5-bf81-c30db1c44708",
       "sigma_rule_path": "sigma\\apt29_t1136_003.yml"
     },
     {
@@ -169,7 +169,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "156a0f13-2e64-487c-aa20-8a9c1d417f5b",
+      "sigma_rule_id": "d9d5f63a-d3bc-402f-ae53-944db996d32c",
       "sigma_rule_path": "sigma\\apt29_t1098_005.yml"
     },
     {
@@ -183,7 +183,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "23dc7059-304c-4aa7-ae5e-195d4c69bb3f",
+      "sigma_rule_id": "37de21ce-b78f-4df9-9ade-4cb1de7c893f",
       "sigma_rule_path": "sigma\\apt29_t1587_003.yml"
     },
     {
@@ -197,7 +197,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "de74ef0f-950c-4bc9-814c-54a5816e4974",
+      "sigma_rule_id": "3960c33a-3216-4b02-b7d1-12ef98f77a8a",
       "sigma_rule_path": "sigma\\apt29_t1005.yml"
     },
     {
@@ -211,7 +211,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "0cb9c728-bb69-4df7-8ebc-12b8ca7b2068",
+      "sigma_rule_id": "ab7a277f-8d70-4030-8b46-478e46032568",
       "sigma_rule_path": "sigma\\apt29_t1105.yml"
     },
     {
@@ -225,7 +225,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "0eaad76e-132b-4a3c-96d6-52231d35975b",
+      "sigma_rule_id": "b3de8df0-4fe8-468b-87bc-73ffabbc0264",
       "sigma_rule_path": "sigma\\apt29_t1651.yml"
     },
     {
@@ -239,7 +239,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "24a48582-dcf9-438a-a096-0c31bdc54a94",
+      "sigma_rule_id": "faa8c48b-a9c6-4360-b771-d1ab96a6eecf",
       "sigma_rule_path": "sigma\\apt29_t1566_001.yml"
     },
     {
@@ -256,7 +256,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "862e6cb4-43ab-4116-a4ba-ce119bb72a5a",
+      "sigma_rule_id": "8e615572-478d-4bff-b91b-ac45970a1ddb",
       "sigma_rule_path": "sigma\\apt29_t1078_004.yml"
     },
     {
@@ -272,7 +272,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "4e0d0688-9df6-495a-a342-b7ed969ca521",
+      "sigma_rule_id": "be032c14-e79e-48c6-be83-550f629a1286",
       "sigma_rule_path": "sigma\\apt29_t1053_005.yml"
     },
     {
@@ -286,7 +286,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "511b214a-93c2-46eb-9147-ff2b01cb2049",
+      "sigma_rule_id": "b09534cb-d6a4-41e3-8156-9bf133a8d52c",
       "sigma_rule_path": "sigma\\apt29_t1016_001.yml"
     },
     {
@@ -300,7 +300,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "d5023cec-fbb8-4318-ba41-9afb87a4a8d1",
+      "sigma_rule_id": "f16a2575-f59e-4b51-809b-5b4461964e5e",
       "sigma_rule_path": "sigma\\apt29_t1587_001.yml"
     },
     {
@@ -314,7 +314,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "7bd03ae2-bdda-440d-8041-f2aab852a278",
+      "sigma_rule_id": "7dc78366-cffe-4a62-b580-5eb3787aecdf",
       "sigma_rule_path": "sigma\\apt29_t1583_006.yml"
     },
     {
@@ -328,7 +328,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "51b7c8e7-c9e4-4d6c-964b-c3380f542e07",
+      "sigma_rule_id": "f989b4af-bc7d-4026-bb13-d77dcd6276a7",
       "sigma_rule_path": "sigma\\apt29_t1090_003.yml"
     },
     {
@@ -343,7 +343,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "b97b214e-1208-4503-9d12-393281196011",
+      "sigma_rule_id": "184a4ebb-85da-43bd-9e19-48b2a3c2f500",
       "sigma_rule_path": "sigma\\apt29_t1037.yml"
     },
     {
@@ -357,7 +357,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "bc2932b5-85f1-49f6-bb32-d1a2d703a026",
+      "sigma_rule_id": "3d3f4ae9-99c7-4d71-b273-a9bf55127f4d",
       "sigma_rule_path": "sigma\\apt29_t1027_006.yml"
     },
     {
@@ -371,7 +371,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "c9f3c8df-1665-408a-a230-5cc8fbf7b88d",
+      "sigma_rule_id": "340fcd36-5f61-44d4-9d8c-09bdcc4674d7",
       "sigma_rule_path": "sigma\\apt29_t1070_004.yml"
     },
     {
@@ -385,7 +385,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "d2246e58-bb48-4526-8aba-47fd8a23d5b1",
+      "sigma_rule_id": "3a503792-ebbb-4528-ab1a-2050c82e02de",
       "sigma_rule_path": "sigma\\apt29_t1203.yml"
     },
     {
@@ -400,7 +400,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "3a580b5a-3849-43ac-8b6d-f705e8ef4f51",
+      "sigma_rule_id": "b27e0fa8-ab63-4189-b558-e891f0e29e1a",
       "sigma_rule_path": "sigma\\apt29_t1550_003.yml"
     },
     {
@@ -414,7 +414,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "d0805d8c-9064-48a3-806b-4aa1fbcf1f6c",
+      "sigma_rule_id": "4b750825-9276-42fd-a695-f2215bb6f005",
       "sigma_rule_path": "sigma\\apt29_t1204_001.yml"
     },
     {
@@ -428,7 +428,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "7b526d66-acb1-462b-bc57-87310f573891",
+      "sigma_rule_id": "83cb7107-d73a-465e-9687-d52883a922b7",
       "sigma_rule_path": "sigma\\apt29_t1036_005.yml"
     },
     {
@@ -442,7 +442,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "5ba3161d-f1e5-4c50-bcfd-53aedd0b33ae",
+      "sigma_rule_id": "3d5609cb-b67b-446b-8b7c-f3004dd48330",
       "sigma_rule_path": "sigma\\apt29_t1110_003.yml"
     },
     {
@@ -456,7 +456,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "d3174d83-dfe3-4c3f-ad48-f62ab7cefecb",
+      "sigma_rule_id": "884b6469-0351-4917-a735-a1c9ade3c4fd",
       "sigma_rule_path": "sigma\\apt29_t1114_002.yml"
     },
     {
@@ -470,7 +470,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "afc8ef9a-5203-416b-8eae-6ca42f31f28a",
+      "sigma_rule_id": "9aceef21-9a17-4787-8acc-b03782e238e5",
       "sigma_rule_path": "sigma\\apt29_t1027_001.yml"
     },
     {
@@ -486,7 +486,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "a41c3af3-07de-4baf-b8ec-8388ddb2bb15",
+      "sigma_rule_id": "d0c00126-e9d8-4c1a-b16c-b12f37a84474",
       "sigma_rule_path": "sigma\\apt29_t1556_007.yml"
     },
     {
@@ -500,7 +500,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "8ecab87f-2d2c-44ae-a6b5-66b9950af5d8",
+      "sigma_rule_id": "06602378-db3c-46a4-a212-a5f09cad948c",
       "sigma_rule_path": "sigma\\apt29_t1059_001.yml"
     },
     {
@@ -515,7 +515,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "6dccf158-e17d-45a2-af2d-6fb45ed1b80a",
+      "sigma_rule_id": "c25a3c6e-27ea-476f-87c1-f96ad6184e49",
       "sigma_rule_path": "sigma\\apt29_t1133.yml"
     },
     {
@@ -530,7 +530,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "3c9714b9-7c27-49b8-8f26-ba156c8c186a",
+      "sigma_rule_id": "9af35cff-58c3-4302-b886-66ed1e90a1d5",
       "sigma_rule_path": "sigma\\apt29_t1037_004.yml"
     },
     {
@@ -544,7 +544,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "154abf19-1183-45d6-8489-f6932b2809d4",
+      "sigma_rule_id": "37422852-3056-4091-9abd-ff675fd44d3f",
       "sigma_rule_path": "sigma\\apt29_t1021_007.yml"
     },
     {
@@ -558,7 +558,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "978257b0-8a24-4e74-9f6d-204907b4cb2f",
+      "sigma_rule_id": "d93221de-a006-4479-9abb-cce3bde7296a",
       "sigma_rule_path": "sigma\\apt29_t1595_002.yml"
     },
     {
@@ -572,7 +572,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "c960f8e5-a645-45e5-9479-e8171e8d4a2f",
+      "sigma_rule_id": "d05596cf-37b3-43f8-8286-bb82b8078128",
       "sigma_rule_path": "sigma\\apt29_t1566_002.yml"
     },
     {
@@ -586,7 +586,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "bbb7acd0-dacd-42f0-8edc-080d0b56b585",
+      "sigma_rule_id": "a227e684-4606-479a-8977-5b2fe94943da",
       "sigma_rule_path": "sigma\\apt29_t1070_006.yml"
     },
     {
@@ -600,7 +600,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "b385c510-65d5-4665-96f0-e379aa335c64",
+      "sigma_rule_id": "2dffcbba-a58a-4c9e-a998-d48fabebeedc",
       "sigma_rule_path": "sigma\\apt29_t1586_003.yml"
     },
     {
@@ -614,7 +614,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "9341fe6e-4678-489b-8140-fed80b8b1e73",
+      "sigma_rule_id": "98aafcb5-1ea7-429b-8824-053e340b3ef5",
       "sigma_rule_path": "sigma\\apt29_t1090_002.yml"
     },
     {
@@ -628,7 +628,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "b3544798-f282-4947-8ed5-561f3c82a254",
+      "sigma_rule_id": "86ee3378-36eb-4de8-aabc-5c0d53bbfc0c",
       "sigma_rule_path": "sigma\\apt29_t1573.yml"
     },
     {
@@ -642,7 +642,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "41005282-5a6a-44ac-831b-5aa43d9744fd",
+      "sigma_rule_id": "93c0234c-274b-416c-a997-613ad36f2ea0",
       "sigma_rule_path": "sigma\\apt29_t1047.yml"
     },
     {
@@ -656,7 +656,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "b206ce5a-0031-4341-ab5b-5a076287a79e",
+      "sigma_rule_id": "69cbf099-8d23-45c0-a80d-07bf48d2acf8",
       "sigma_rule_path": "sigma\\apt29_t1110_001.yml"
     },
     {
@@ -670,7 +670,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "e1006467-4223-4458-b7d5-11edc2fc7610",
+      "sigma_rule_id": "c991149b-96ee-4b5e-bd91-f480e8a0ef83",
       "sigma_rule_path": "sigma\\apt29_t1199.yml"
     },
     {
@@ -684,7 +684,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "9f6cd8b8-652b-44e9-a018-75f589565930",
+      "sigma_rule_id": "77b47944-b61d-4e2b-b288-6effac5dc556",
       "sigma_rule_path": "sigma\\apt29_t1566_003.yml"
     },
     {
@@ -701,7 +701,7 @@
         "Autenticaciones desde ubicaciones/ASNs no habituales.",
         "Accesos laterales: misma cuenta autenticando en múltiples hosts en ventana corta."
       ],
-      "sigma_rule_id": "cf46100e-73c7-400d-a885-aad1dcaedfc0",
+      "sigma_rule_id": "6c7602ed-9ba5-42af-928e-45de72af1ce3",
       "sigma_rule_path": "sigma\\apt29_t1078.yml"
     },
     {
@@ -715,7 +715,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "e61f23c1-cd35-43b3-bd1a-413017bd95d9",
+      "sigma_rule_id": "0031289a-7d20-4bde-b0c1-a822cf8cb9e2",
       "sigma_rule_path": "sigma\\apt29_t1505_003.yml"
     },
     {
@@ -729,7 +729,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "8bd48b93-257e-4ad4-abe1-338dd7958858",
+      "sigma_rule_id": "5e99a790-3ff3-4451-9f98-e52ab748ede5",
       "sigma_rule_path": "sigma\\apt29_t1059_006.yml"
     },
     {
@@ -743,7 +743,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "3dad16f5-c776-4612-8066-ba9104e52eb2",
+      "sigma_rule_id": "4ccdac02-298b-4442-976a-563342634f75",
       "sigma_rule_path": "sigma\\apt29_t1665.yml"
     },
     {
@@ -757,7 +757,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "8db08008-f713-470d-947d-03e9b0e7c34e",
+      "sigma_rule_id": "244b76bf-6164-4027-af26-3d216dc5742a",
       "sigma_rule_path": "sigma\\apt29_t1218_005.yml"
     },
     {
@@ -771,7 +771,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "23b91a94-e345-40df-a39d-b6d6836397e2",
+      "sigma_rule_id": "69aefbed-4836-4094-959b-d618e9af5961",
       "sigma_rule_path": "sigma\\apt29_t1003_004.yml"
     },
     {
@@ -785,7 +785,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "fc2f7dae-bb22-41c9-a49e-144b081bbcb5",
+      "sigma_rule_id": "94ff57f7-dec6-4972-9f02-ad0d01bad0c2",
       "sigma_rule_path": "sigma\\apt29_t1190.yml"
     },
     {
@@ -799,7 +799,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "e76e183a-908f-457a-b323-c8038bd4d10d",
+      "sigma_rule_id": "bf3c1bbf-6af0-4c33-9638-87660204e7ab",
       "sigma_rule_path": "sigma\\apt29_t1553_005.yml"
     },
     {
@@ -813,7 +813,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "a019ff12-041e-486d-a772-7cbe7b70bc18",
+      "sigma_rule_id": "07b72565-b950-4064-be4a-e46719266c80",
       "sigma_rule_path": "sigma\\apt29_t1649.yml"
     },
     {
@@ -827,7 +827,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "81820403-2075-417a-984c-40f97a1cf075",
+      "sigma_rule_id": "c38b6788-2757-41fd-9274-8b76d7bc5114",
       "sigma_rule_path": "sigma\\apt29_t1087_004.yml"
     },
     {
@@ -842,7 +842,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "fecba396-a88c-4dc1-8e87-0ca2c778064b",
+      "sigma_rule_id": "6934eacc-f376-4df4-95b8-23dee02c667b",
       "sigma_rule_path": "sigma\\apt29_t1098_002.yml"
     },
     {
@@ -859,7 +859,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "108ed1f0-4ac0-4ff2-a4d4-f0483d2a0331",
+      "sigma_rule_id": "2eeb3059-ca64-4d8e-80e1-e733088261c8",
       "sigma_rule_path": "sigma\\apt29_t1078_003.yml"
     },
     {
@@ -874,7 +874,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "7166294c-047b-4295-82cd-a7c8c636f79d",
+      "sigma_rule_id": "34ee55da-8824-4bf3-a762-432d7d80ebae",
       "sigma_rule_path": "sigma\\apt29_t1546_008.yml"
     },
     {
@@ -888,7 +888,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "c21f8d2e-d2d1-45c4-9724-6a6a1b3c41c3",
+      "sigma_rule_id": "c95a3505-f827-4401-bfdd-6c1551f10d71",
       "sigma_rule_path": "sigma\\apt29_t1059_009.yml"
     },
     {
@@ -902,7 +902,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "50d182f1-01f8-4a31-9aec-f7b310c277fc",
+      "sigma_rule_id": "a34de1c2-ba2f-472b-80f7-3211c216f456",
       "sigma_rule_path": "sigma\\apt29_t1586_002.yml"
     },
     {
@@ -916,7 +916,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "ddadadd0-f6ed-4b7c-96b2-f13668020cf2",
+      "sigma_rule_id": "e27bb3df-94f7-4ade-9275-cde48c294a0e",
       "sigma_rule_path": "sigma\\apt29_t1562_008.yml"
     },
     {
@@ -930,7 +930,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "f33a681e-2195-4e46-8a2b-3aa1175949ee",
+      "sigma_rule_id": "c91b3f6c-f709-41d9-b2e3-e5bf7df1b5a8",
       "sigma_rule_path": "sigma\\apt29_t1204_002.yml"
     },
     {
@@ -945,7 +945,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "2a0f7a2a-9480-4839-b760-f7b1a3cf7e7e",
+      "sigma_rule_id": "047a1ce8-4a26-4cfd-9e78-08e2ed4f72fa",
       "sigma_rule_path": "sigma\\apt29_t1548_002.yml"
     },
     {
@@ -959,7 +959,7 @@
         "Definir fuentes de log necesarias para observar esta técnica y construir baseline.",
         "Buscar desviaciones respecto a comportamiento normal del entorno (hosts/usuarios/horarios)."
       ],
-      "sigma_rule_id": "8794465b-270b-4d1b-af4c-cd813d9a04dd",
+      "sigma_rule_id": "090f225f-364c-4387-b611-b13c9084be66",
       "sigma_rule_path": "sigma\\apt29_t1027_002.yml"
     }
   ]

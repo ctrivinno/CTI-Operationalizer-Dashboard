@@ -1,5 +1,5 @@
 title: "APT29: T1105 - Ingress Tool Transfer (draft)"
-id: 0cb9c728-bb69-4df7-8ebc-12b8ca7b2068
+id: ab7a277f-8d70-4030-8b46-478e46032568
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1105 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

@@ -1,5 +1,5 @@
 title: "APT29: T1583.006 - Web Services (draft)"
-id: 7bd03ae2-bdda-440d-8041-f2aab852a278
+id: 7dc78366-cffe-4a62-b580-5eb3787aecdf
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1583.006 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

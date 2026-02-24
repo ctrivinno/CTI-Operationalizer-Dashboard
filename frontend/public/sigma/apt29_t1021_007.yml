@@ -1,5 +1,5 @@
 title: "APT29: T1021.007 - Cloud Services (draft)"
-id: 154abf19-1183-45d6-8489-f6932b2809d4
+id: 37422852-3056-4091-9abd-ff675fd44d3f
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1021.007 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya

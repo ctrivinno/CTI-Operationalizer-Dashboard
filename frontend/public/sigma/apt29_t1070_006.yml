@@ -1,5 +1,5 @@
 title: "APT29: T1070.006 - Timestomp (draft)"
-id: bbb7acd0-dacd-42f0-8edc-080d0b56b585
+id: a227e684-4606-479a-8977-5b2fe94943da
 status: experimental
 description: Borrador SIGMA generado a partir de técnica MITRE T1070.006 para operacionalización CTI→Detección. Requiere ajuste a fuentes de log reales.
 author: Cristina Triviño Troya
